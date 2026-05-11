@@ -1,0 +1,81 @@
+/* Custom Styles to match original GastroBase aesthetics */
+:root {
+    --brand-dark: rgb(15, 23, 41);
+    --brand-dark-hover: rgb(25, 35, 60);
+    --sidebar-bg: #0d1117;
+    --sidebar-hover: #1a2230;
+    --topbar-bg: #0d1117;
+    --main-bg: #eef0f2;
+    --btn-primary-bg: #3b38cc;
+    --btn-primary-hover: #2e2ba6;
+}
+
+body {
+    font-family: 'IBM Plex Sans', Arial, sans-serif;
+    background-color: var(--main-bg);
+}
+
+.bg-brand-dark {
+    background-color: var(--brand-dark) !important;
+}
+
+.bg-sidebar {
+    background-color: var(--sidebar-bg) !important;
+}
+
+.btn-custom-primary {
+    background-color: var(--btn-primary-bg) !important;
+    color: white !important;
+    border-color: #777 !important;
+}
+
+.btn-custom-primary:hover {
+    background-color: var(--btn-primary-hover) !important;
+}
+
+.btn-brand-dark {
+    background-color: var(--brand-dark) !important;
+    color: white !important;
+}
+
+.btn-brand-dark:hover {
+    background-color: var(--brand-dark-hover) !important;
+    color: white !important;
+}
+
+/* Sidebar styling overrides */
+.sidebar-link {
+    color: #8a9ab0 !important;
+    font-size: 13.5px;
+    border-radius: 0;
+    transition: background 0.15s, color 0.15s;
+}
+
+.sidebar-link:hover, .sidebar-link.active {
+    background-color: var(--sidebar-hover) !important;
+    color: #fff !important;
+}
+
+.sidebar-nav-label {
+    font-size: 10px;
+    font-weight: 600;
+    color: #8a9ab0;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* Custom left panel for login/registro */
+.left-panel-custom {
+    background-color: var(--brand-dark);
+    position: relative;
+    overflow: hidden;
+}
+
+.left-panel-custom::before, .left-panel-custom::after {
+    content: ''; 
+    position: absolute; 
+    background-color: rgba(255, 255, 255, 0.05); 
+    border-radius: 50%; 
+}
+.left-panel-custom::before { width: 300px; height: 300px; top: -100px; left: -100px; }
+.left-panel-custom::after { width: 400px; height: 400px; bottom: -150px; right: -100px; }
